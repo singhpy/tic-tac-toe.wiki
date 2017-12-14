@@ -4,4 +4,4 @@ The project is designed to explain and teach python concepts in fun way by devel
 * A front end game interface developed in Tkinter
 * Creating players profile - Exploring .....
 
-Before we start lets quickly review the recommended way to write as per pep8.
+Before we start lets quickly review the recommended way to develop any project in python as per pep8 guide here.
